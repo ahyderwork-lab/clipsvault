@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+.git/
+.gitignore
+start.bat
+cookies.txt
+data/
+.env
+android/
+android-app/
+static/downloads/ClipsVault.apk
+scripts/apk_delta.xz
+little-wild-3d-videos/
+*.mp4
