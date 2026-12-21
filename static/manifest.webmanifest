@@ -1,0 +1,77 @@
+{
+  "id": "/",
+  "name": "ClipsVault — Social Video & Caption Downloader",
+  "short_name": "ClipsVault",
+  "description": "Download TikTok without watermark, Instagram Reels 1080p H.264, Facebook, YouTube 4K with audio, X videos, MP3 audio & full captions in one click.",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#090b10",
+  "theme_color": "#090b10",
+  "categories": ["multimedia", "utilities", "social"],
+  "icons": [
+    {
+      "src": "/static/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/static/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/static/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/static/og-image.png",
+      "sizes": "1200x630",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "ClipsVault — Download Any Social Video Without Watermark"
+    }
+  ],
+  "share_target": {
+    "action": "/",
+    "method": "GET",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  },
+  "shortcuts": [
+    {
+      "name": "TikTok No Watermark",
+      "short_name": "TikTok",
+      "url": "/tiktok-downloader",
+      "icons": [{ "src": "/static/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Instagram Reels HD",
+      "short_name": "Instagram",
+      "url": "/instagram-downloader",
+      "icons": [{ "src": "/static/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "YouTube 4K & MP3",
+      "short_name": "YouTube",
+      "url": "/youtube-downloader",
+      "icons": [{ "src": "/static/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Facebook Reels HD",
+      "short_name": "Facebook",
+      "url": "/facebook-downloader",
+      "icons": [{ "src": "/static/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

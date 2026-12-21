@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "me.clipsvault.app",
+      "sha256_cert_fingerprints": [
+        "AF:67:9C:0F:44:49:50:8B:1A:E9:9E:3E:55:14:C5:11:EC:FC:FE:13:DB:2D:5A:68:75:D6:C6:54:AB:04:53:20"
+      ]
+    }
+  }
+]
